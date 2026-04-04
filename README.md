@@ -86,18 +86,3 @@ I'm especially interested in how **agentic AI** interacts with distributed envir
 </div>
 
 ---
-
-# 📊 GitHub Overview
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <h3>GitHub Stats</h3>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=LakshyaPachisia12&theme=tokyonight&hide_border=true" width="95%" />
-    </td>
-    <td align="center" width="50%">
-      <h3>Contributions</h3>
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshyaPachisia12&bg_color=0d1117&color=9A9A9A&line=6f42c1&point=ffffff&area=true&hide_border=true" width="95%" />
-    </td>
-  </tr>
-</table>
