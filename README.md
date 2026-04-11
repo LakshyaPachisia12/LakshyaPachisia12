@@ -12,10 +12,11 @@ I'm especially interested in how **agentic AI** interacts with distributed envir
 
 # 🚀 Projects
 
-- **AlpacaDB** — database engine from scratch (C, B+ Trees, WAL, buffer manager, query executor)  
+- **AlpacaDB** — database engine from scratch (C, B+ Trees, WAL, buffer manager, query executor)
+- **Logickos** — deterministic verification framework for LLM reasoning using DAG-based decomposition and graph-theoretic auditing
 - **NFC Smart Payment System** — Raspberry Pi + NFC + FaceID + MySQL + Next.js  
 - **Progressive P2P Music Streaming** — TCP/UDP hybrid protocol with chunked low-latency playback  
-- **AI Navigation Aid** — YOLOv8 + MiDaS powered depth-aware mobility assistance  
+- **AI Navigation Aid** — YOLOv8 + MiDaS powered depth-aware mobility assistance
 
 ---
 
@@ -60,7 +61,7 @@ I'm especially interested in how **agentic AI** interacts with distributed envir
   </tr>
   <tr>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,postman,figma,canva,notion&theme=dark" width="200"/>
+      <img src="https://skillicons.dev/icons?i=git,github,postman,figma,notion&theme=dark" width="200"/>
     </td>
     <td align="center">
       <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,aws,gcp&theme=dark" width="200"/>
