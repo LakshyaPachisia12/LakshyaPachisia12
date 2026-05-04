@@ -2,21 +2,9 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=7DF9FF&width=500&lines=Systems+%7C+AI+Developer;Distributed+Systems+%7C+Database+Internals;Agentic+AI+%7C+Machine+Learning;Building+End-to-End+Systems)](https://git.io/typing-svg)
 
-I'm a Computer Science student at **PES University**, focusing on **systems engineering, database internals, distributed systems, and modern AI**.  
-I enjoy building software that goes beyond application-level logic, systems with correctness, performance, coordination, and reliability at the center.
-
-My work spans from **custom storage engines and communication protocols** to **P2P systems, intelligent agentic workflows, and production-grade backend services**.  
-I'm especially interested in how **agentic AI** interacts with distributed environments and how systems principles shape scalable ML infrastructure.
-
----
-
-# 🚀 Projects
-
-- **AlpacaDB** — database engine from scratch (C, B+ Trees, WAL, buffer manager, query executor)
-- **Logickos** — deterministic verification framework for LLM reasoning using DAG-based decomposition and graph-theoretic auditing
-- **NFC Smart Payment System** — Raspberry Pi + NFC + FaceID + MySQL + Next.js  
-- **Progressive P2P Music Streaming** — TCP/UDP hybrid protocol with chunked low-latency playback  
-- **AI Navigation Aid** — YOLOv8 + MiDaS powered depth-aware mobility assistance
+I'm a CS undergrad at PES University working on systems that operate at scale.  
+My work spans distributed systems, database internals, backend infrastructure, and AI, with occasional exploration in compression and security.  
+I’m particularly interested in building systems where correctness, performance, and reliability are primary concerns
 
 ---
 
@@ -31,7 +19,6 @@ I'm especially interested in how **agentic AI** interacts with distributed envir
 
 <div align="center">
 
-<!-- Main container width control -->
 <div style="max-width: 800px; margin: auto;">
 
 <table style="width: 100%; margin-bottom: 20px;">
