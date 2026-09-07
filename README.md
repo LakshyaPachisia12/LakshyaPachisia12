@@ -1,76 +1,90 @@
-# 👋 Hey, I'm Lakshya
+# Lakshya Pachisia
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=7DF9FF&width=500&lines=Systems+%7C+AI+Developer;Distributed+Systems+%7C+Database+Internals;Agentic+AI+%7C+Machine+Learning;Building+End-to-End+Systems)](https://git.io/typing-svg)
+**Computer Science @ PES University · Bengaluru**
 
-I'm a CS undergrad at PES University working on systems that operate at scale.  
-My work spans distributed systems, database internals, backend infrastructure, and AI, with occasional exploration in compression and security.  
-I’m particularly interested in building systems where correctness, performance, and reliability are primary concerns
+I build systems at the intersection of **AI, systems, and infrastructure**.
+
+Currently exploring:
+- 🧠 LLM inference, post-training, and model efficiency
+- ⚡ KV-cache compression and efficient inference
+- 🤖 Agentic AI and multi-agent systems
+- 🗄️ Database internals and distributed systems
+
+I like working close to the underlying systems, where **performance, correctness, and reliability actually matter.**
 
 ---
 
-# 🌐 Socials  
+### 🚧 Currently Building
+
+**LAKV · Adaptive KV-Cache Compression**
+
+A training-free KV-cache compression framework for Qwen2.5-7B-Instruct.
+
+→ 2.81× KV-cache compression  
+→ Layer-aware importance scoring  
+→ INT8 / INT4 / token dropping  
+→ Investigating compression vs. reasoning accuracy
+
+[View project →](https://github.com/LakshyaPachisia12)
+
+---
+
+### 🔬 Selected Work
+
+| Project | What I built |
+|---|---|
+| **LAKV** | Adaptive KV-cache compression for multi-agent LLM systems |
+| **Logickos** | Deterministic reasoning verifier using graph-based analysis |
+| **AlpacaDB** | Relational database built from scratch with B-Trees and query optimization |
+| **SENTINEL** | Multi-agent GenAI system built during my internship at Visa |
+
+---
+
+### 💼 Experience
+
+**Visa · Software Development Intern**  
+`Jun 2026 – Aug 2026`
+
+Built **SENTINEL**, a 6-agent GenAI system that converts Jira stories into production-ready PySpark validation scripts.
+
+- Schema-grounded routing across 7 enterprise data domains
+- Deterministic business-rule extraction and code generation
+- Static analysis + AST-based code repair
+- 18 modular validation patterns
+- React + FastAPI review interface
+
+**Mstack Chemicals · Backend Intern**  
+`May 2025 – Aug 2025`
+
+Designed and shipped a FastAPI microservice with **156 REST endpoints** across 25+ PostgreSQL models.
+
+---
+
+### 🧰 Tools I Work With
+
+**Languages**
+
+`Python` `C` `Java` `JavaScript` `SQL` `Dart`
+
+**AI / ML**
+
+`PyTorch` `HuggingFace` `Transformers` `LangGraph` `LLM APIs` `OpenCV`
+
+**Systems**
+
+`PySpark` `Kafka` `Trino` `Docker` `Kubernetes`
+
+**Backend**
+
+`FastAPI` `Flask` `PostgreSQL` `MySQL` `MongoDB`
+
+---
+
+### 🌐 Find Me
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lakshya-pachisia)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LakshyaPachisia12)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lakshyapachisia@gmail.com)
 
 ---
 
-# 🧰 Tech Stack
-
-<div align="center">
-
-<div style="max-width: 800px; margin: auto;">
-
-<table style="width: 100%; margin-bottom: 20px;">
-  <tr>
-    <th align="center">Languages</th>
-    <th align="center">Frameworks</th>
-    <th align="center">Libraries</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=python,c,scala,js,dart,html,css&theme=dark" width="200"/>
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,express,flutter&theme=dark" width="200"/>
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" width="200"/>
-    </td>
-  </tr>
-</table>
-
-<table style="width: 100%; margin-bottom: 20px;">
-  <tr>
-    <th align="center">Tools</th>
-    <th align="center">Cloud / DevOps</th>
-    <th align="center">Databases</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=git,github,postman,figma,notion&theme=dark" width="200"/>
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,aws,gcp&theme=dark" width="200"/>
-    </td>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" width="200"/>
-    </td>
-  </tr>
-</table>
-
-<table style="width: 60%; margin: auto;">
-  <tr>
-    <th align="center">Workspace</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://skillicons.dev/icons?i=raspberrypi,linux,arch,vscode&theme=dark" width="200"/>
-    </td>
-  </tr>
-</table>
-
-</div>
-</div>
-
----
+<sub>Building things, breaking things, figuring out why.</sub>
