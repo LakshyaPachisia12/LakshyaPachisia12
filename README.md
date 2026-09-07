@@ -25,7 +25,7 @@ A training-free KV-cache compression framework for Qwen2.5-7B-Instruct.
 → INT8 / INT4 / token dropping  
 → Investigating compression vs. reasoning accuracy
 
-[View project →](https://github.com/LakshyaPachisia12)
+[View project →](https://github.com/LakshyaPachisia12/LAKV)
 
 ---
 
